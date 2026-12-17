@@ -6,7 +6,7 @@ import LogoOgColor from '../assets/Logo_OG_Colour.png';
 const links = [
   { label: 'HOME', href: '/', key: 'home' },
   { label: 'TOURS', href: '/tours', key: 'tours' },
-  { label: 'FLEET', href: '/fleet', key: 'fleet' },
+  // { label: 'FLEET', href: '/fleet', key: 'fleet' },
 ];
 
 export default function Nav({ activePage }) {
